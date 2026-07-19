@@ -23,7 +23,7 @@ Useful mental picture:
 
 ## Etymology & Meaning
 
-The term comes from Latin `singularis`, meaning: 
+The term comes from Latin `singularis`, meaning:
 - single
 - unique
 
@@ -47,7 +47,7 @@ exceptional
 (math) a case where the normal theory doesn't apply
 ```
 
-## Singular / non-singular transformation: 
+## Singular / non-singular transformation
 
 A singular matrix loses information during the transformation; a non-singular matrix preserves all information.
 
@@ -94,4 +94,42 @@ Before                              After
 > [!NOTE]
 > Every output point corresponds to exactly one input point, so the transformation is reversible.<br>
 > Matrix is `non-singular`.
+---
+
+# Determinant
+
+## Mental model
+
+The matrix describes how space is transformed.
+The determinant is the scale factor of transformation.
+
+## Characteristics
+| Determinant   | Meaning                                                  |
+|---------------|----------------------------------------------------------|
+| **Positive**  | Keeps orientation                                        |
+| **Negative**  | Flips orientation                                        |
+| **Magnitude** | How much the area (2D) or volume (3D) is scaled          |
+| **Zero**      | Crushes space so information is lost (`singular` metrix) |
+
+## Formula
+
+### 2x dimension:
+```
+    --   --
+A = | a b |
+    | c d |
+    --   --
+    
+det(A) = ad - bc
+```
+### 3x dimension:
+```
+    ---   ---
+A = | a b c |
+    | d e f |
+    | g h i |
+    ---   ---
+    
+det(A) = aei + bfg + cdh - ceg - bdi - afh
+```
 ---
